@@ -1,0 +1,12 @@
+{
+  "name": "kb-cinematic-cloud",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "4.166.0"
+  }
+}
